@@ -1,9 +1,9 @@
 {
    "latestAddedVersionIds": [
-    "daitaku-helios-original",
-    "ines-fujin-valentine",
     "mejiro-ryan-valentine",
-    "shinko-windy-original"
+    "shinko-windy-original",
+    "mr-cb-original",
+    "twin-turbo-original"
   ],
   "characters": [
     {
@@ -293,6 +293,14 @@
     {
       "id": "shinko-windy",
       "name": "Shinko Windy"
+    },
+    {
+      "id": "mr-cb",
+      "name": "Mr. C.B."
+    },
+    {
+      "id": "twin-turbo",
+      "name": "Twin Turbo"
     }
   ],
   "versions": [
@@ -1223,6 +1231,22 @@
       "versionName": "Original",
       "archived": false,
       "avatar": "/Umas/chara_stand_1043_104301.png"
+    },
+    {
+      "id": "mr-cb-original",
+      "characterId": "mr-cb",
+      "displayName": "Mr. C.B.",
+      "versionName": "Original",
+      "archived": false,
+      "avatar": "/Umas/chara_stand_1057_105701.png"
+    },
+    {
+      "id": "twin-turbo-original",
+      "characterId": "twin-turbo",
+      "displayName": "Twin Turbo",
+      "versionName": "Original",
+      "archived": false,
+      "avatar": "/Umas/chara_stand_1066_106601.png"
     }
   ] 
 }
