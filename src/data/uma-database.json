@@ -1,9 +1,9 @@
 {
    "latestAddedVersionIds": [
-    "mejiro-ryan-valentine",
     "shinko-windy-original",
     "mr-cb-original",
-    "twin-turbo-original"
+    "twin-turbo-original",
+    "daiichi-ruby-original"
   ],
   "characters": [
     {
@@ -301,6 +301,10 @@
     {
       "id": "twin-turbo",
       "name": "Twin Turbo"
+    },
+    {
+      "id": "daiichi-ruby-original",
+      "name": "Daiichi Ruby"
     }
   ],
   "versions": [
@@ -1247,6 +1251,14 @@
       "versionName": "Original",
       "archived": false,
       "avatar": "/Umas/chara_stand_1066_106601.png"
+    },
+    {
+      "id": "daiichi-ruby-original",
+      "characterId": "daiichi-ruby",
+      "displayName": "Daiichi Ruby",
+      "versionName": "Original",
+      "archived": false,
+      "avatar": "/Umas/chara_stand_1085_108501.png"
     }
   ] 
 }
