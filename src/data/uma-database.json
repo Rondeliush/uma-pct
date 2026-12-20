@@ -1,9 +1,9 @@
 {
    "latestAddedVersionIds": [
-    "shinko-windy-original",
     "mr-cb-original",
     "twin-turbo-original",
-    "daiichi-ruby-original"
+    "daiichi-ruby-original",
+    "symboli-kris-s-original"
   ],
   "characters": [
     {
@@ -305,7 +305,12 @@
     {
       "id": "daiichi-ruby",
       "name": "Daiichi Ruby"
+    },
+    {
+      "id": "symboli-kris-s",
+      "name": "Symboli Kris S"
     }
+    
   ],
   "versions": [
     {
@@ -1259,6 +1264,14 @@
       "versionName": "Original",
       "archived": false,
       "avatar": "/Umas/chara_stand_1085_108501.png"
+    },
+    {
+      "id": "symboli-kris-s-original",
+      "characterId": "symboli-kris-s",
+      "displayName": "Symboli Kris S",
+      "versionName": "Original",
+      "archived": false,
+      "avatar": "/Umas/chara_stand_1083_108301.png"
     }
   ] 
 }
