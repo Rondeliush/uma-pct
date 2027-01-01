@@ -309,6 +309,10 @@
     {
       "id": "symboli-kris-s",
       "name": "Symboli Kris S"
+    },
+    {
+      "id": "sakura-laurel",
+      "name": "Sakura Laurel"
     }
     
   ],
@@ -1288,6 +1292,14 @@
       "versionName": "Ballroom",
       "archived": false,
       "avatar": "/Umas/chara_stand_1069_106902.png"
+    },
+    {
+      "id": "sakura-laurel-original",
+      "characterId": "sakura-laurel",
+      "displayName": "Sakura Laurel",
+      "versionName": "Original",
+      "archived": false,
+      "avatar": "/Umas/chara_stand_1076_107601.png"
     }
   ] 
 }
